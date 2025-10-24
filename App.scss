@@ -1,0 +1,146 @@
+body {
+  background-color: white;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #C32525;
+  padding: 0.8rem 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+
+  .navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+  }
+
+  .navbar-right a {
+    color: white;
+    text-decoration: none;
+    background-color: #C32525;
+    padding: 8px 18px;
+    margin-left: 8px;
+    border-radius: 6px;
+    transition: 0.2s;
+
+    &:hover {
+      background-color: #F95F5F;
+      color: white;
+    }
+  }
+}
+.calc-page {
+  background-color: white;
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calc-card {
+  background-color: #F95F5F;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  gap: 25px;
+  width: 650px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.calc-img img {
+  width: 250px;
+  border-radius: 8px;
+}
+
+.calc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.calc-info h4 {
+  font-size: 14px;
+  color: white;
+}
+
+.calc-info label {
+  font-size: 13px;
+  color: white;
+} 
+
+.calc-info input {
+  background: #C32525;
+  border: none;
+  border-radius: 5px;
+  padding: 6px;
+  color: white;
+}
+
+.calc-info button {
+  background: #C32525;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover {
+    background: #F95F5F;
+    color: white;
+  }
+}
+
+.calc-info p {
+  font-size: 13px;
+  margin-top: 8px;
+  color: white;
+}
+
+
+.sobre-page {
+  background-color: white;
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sobre-content {
+  background-color: #F95F5F;
+  padding: 40px;
+  border-radius: 10px;
+  width: 800px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  text-align: justify;
+}
+
+.sobre-content h3 {
+  text-align: left;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.sobre-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #dff6ff;
+}
+
+.sobre-content footer {
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+}
